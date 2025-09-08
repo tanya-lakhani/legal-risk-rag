@@ -1,6 +1,6 @@
 # AI-Powered Legal Risk Compliance Assistant  
 
-This project implements a Retrieval-Augmented Generation (RAG) pipeline to assist legal professionals in contract risk assessment. By combining semantic retrieval with a large language model (LLM), the assistant identifies and categorizes risks in lengthy contracts—reducing manual workload, improving consistency, and enhancing decision-making.  
+This project is an AI-powered **Legal Risk Compliance Assistant** built using a Retrieval-Augmented Generation (RAG) pipeline. It analyzes lengthy contracts, retrieves the most relevant clauses, and generates structured risk assessments (category, severity, rationale, and suggestions). By combining **semantic chunking, FAISS retrieval, reranking, and Gemini LLM**, it reduces review time, improves consistency, and supports better decision-making in compliance-heavy environments.
 
 ---
 
